@@ -24,6 +24,14 @@ export default function ProductList() {
 
   if (loading) return <section id="products" className="products">Memuat produk...</section>
 
+  if (!loading && products.length === 0)
+    return (
+      <section id="products" className="products">
+        <h2 className="section-title">Pilihan Minuman</h2>
+        <p className="section-sub">Saat ini belum ada produk — coba lagi nanti.</p>
+      </section>
+    )
+
   return (
     <section id="products" className="products" aria-label="Daftar Produk">
       <h2 className="section-title">Pilihan Minuman</h2>
