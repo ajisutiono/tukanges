@@ -11,8 +11,8 @@ Features
 Setup
 1. Copy `.env.example` to `.env.local` and set your Contentful credentials:
 
-   VITE_CONTENTFUL_SPACE_ID=5m7sajx2m0mo
-   VITE_CONTENTFUL_ACCESS_TOKEN=lfO0wbfWnvGilPgOWjl43gDgBzRhtPjcsrwvHddyass
+   VITE_CONTENTFUL_SPACE_ID=
+   VITE_CONTENTFUL_ACCESS_TOKEN=
 
    NOTE: Do not commit `.env.local` to git and avoid putting secrets in documentation or public repos.
 
